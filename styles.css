@@ -1,0 +1,79 @@
+/* Global */
+* { box-sizing: border-box; }
+html,body { height:100%; }
+body {
+  margin:0;
+  font-family: 'Montserrat', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:#efefef;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:40px 20px;
+}
+
+/* Container centers the card */
+.container { width:380px; max-width:92%; }
+
+/* Card style */
+.card {
+  background:#fff;
+  border-radius:8px;
+  padding:28px 28px 20px 28px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  border:1px solid rgba(0,0,0,0.05);
+}
+.card h2 {
+  margin:0 0 18px 0;
+  font-size:28px;
+  text-align:center;
+  font-weight:700;
+  letter-spacing:0.2px;
+}
+
+.form-group { margin-bottom:16px; }
+.form-group label { display:block; font-size:14px; margin-bottom:8px; color:#222; }
+
+input[type="text"], input[type="email"], input[type="password"] {
+  width:100%;
+  padding:10px 12px;
+  border-radius:6px;
+  border:1px solid #e6e6e6;
+  background:#fff;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.02);
+  font-size:14px;
+}
+input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus {
+  outline:none;
+  border-color:#93c5fd;
+  box-shadow:0 0 0 4px rgba(59,130,246,0.08);
+}
+
+/* Radio layout */
+.membership-label { margin-bottom:8px; }
+.radio-group { display:flex; align-items:center; gap:10px; margin-bottom:6px; }
+.radio-group input[type="radio"] {
+  width:16px; height:16px; accent-color:#3ea64d;
+}
+.radio-group label { margin:0; font-size:15px; }
+
+/* Submit button */
+.btn-primary {
+  display:block;
+  width:100%;
+  margin-top:12px;
+  padding:10px 16px;
+  border-radius:6px;
+  background:#3ea64d; /* green */
+  color:#fff;
+  border:none;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+}
+.btn-primary:active { transform:translateY(1px); }
+
+/* Small screens */
+@media (max-width:420px){
+  .card { padding:22px; }
+  .card h2 { font-size:22px; }
+}
